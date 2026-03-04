@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gerry's Grill - Dessert</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" width="120" class="logo">
+    <h1>Gerry's Grill</h1>
+  </header>
+
+  <nav>
+    <a href="maincourse.html">Main Course</a>
+    <a href="drinks.html">Drinks</a>
+    <a href="dessert.html">Dessert</a>
+  </nav>
+
+  <div class="menu fade-in">
+    <h2>Dessert</h2>
+
+    <div class="item card">
+      <img src="flan.png">
+      <p>Leche Flan - 135</p>
+      Quantity: <input type="number" id="flan">
+    </div>
+
+    <div class="item card">
+      <img src="halo.png">
+      <p>Halo-Halo - 165</p>
+      Quantity: <input type="number" id="halo">
+    </div>
+
+    <div class="item card">
+      <img src="turon.jpg">
+      <p>Turon - 180</p>
+      Quantity: <input type="number" id="turon">
+    </div>
+
+    <div class="age-input">
+      Age: <input type="number" id="age">
+    </div>
+
+    <button onclick="computeDessert()">Place Order</button>
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

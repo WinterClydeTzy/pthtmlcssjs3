@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gerry's Grill - Main Course</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" width="120" class="logo">
+    <h1>Gerry's Grill</h1>
+  </header>
+
+  <nav>
+    <a href="maincourse.html">Main Course</a>
+    <a href="drinks.html">Drinks</a>
+    <a href="dessert.html">Dessert</a>
+  </nav>
+
+  <div class="menu fade-in">
+    <h2>Main Course</h2>
+
+    <div class="item card">
+      <img src="sisig.png">
+      <p>Pork Sisig - 395</p>
+      Quantity: <input type="number" id="sisig">
+    </div>
+
+    <div class="item card">
+      <img src="pusit.jpg">
+      <p>Inihaw na Pusit - 420</p>
+      Quantity: <input type="number" id="pusit">
+    </div>
+
+    <div class="item card">
+      <img src="pata.jpg">
+      <p>Crispy Pata - 750</p>
+      Quantity: <input type="number" id="pata">
+    </div>
+
+    <div class="age-input">
+      Age: <input type="number" id="age">
+    </div>
+
+    <button onclick="computeMain()">Place Order</button>
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
